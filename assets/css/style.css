@@ -268,7 +268,7 @@ a.project-card:hover { border-color: #677858; transform: translateY(-4px); }
   .hero h1 { font-size: clamp(3.25rem, 12vw, 5.25rem); }
   .hero-role { max-width: 26ch; margin-top: 20px; }
   .hero-description { max-width: 35ch; margin-top: 10px; }
-  .hero-actions { margin-top: 26px; gap: 24px; }
+  .hero-actions { flex-wrap: wrap; margin-top: 26px; gap: 12px 20px; }
   .button { padding: 15px 19px; font-size: 11px; gap: 28px; }
   .text-link { font-size: 11px; gap: 13px; }
   .hero-glow { background: radial-gradient(ellipse at 66% 72%, #446b2521, transparent 60%); }
